@@ -1,0 +1,10 @@
+const e=`https://cdn.jsdelivr.net/pyodide/v314.0.8/full/`,t=`/home/pyodide/lp`;async function n({loadPyodide:n,zip:r,mountData:i,status:a=()=>{},indexURL:o=e,onDeadline:s=()=>{},visitor:c=!1}){a(`Starting Python`);let l=await n(o?{indexURL:o}:{});a(`Unpacking the course`),l.unpackArchive(r,`zip`,{extractDir:t}),l.registerJsModule(`lp_host`,{deadline:e=>s(Number(e))}),l.FS.mkdirTree(t+`/data`),await i(l,t+`/data`),l.runPython(`
+import os, sys
+os.environ["LP_WEB"] = "1"
+os.environ["LP_VISITOR"] = "${+!!c}"
+sys.path.insert(0, ${JSON.stringify(t)})
+os.chdir(${JSON.stringify(t)})
+import server
+`);let u=l.pyimport(`server`).handle_json,d=l.pyimport(`webdata`);return{py:l,exportFiles(){return JSON.parse(d.export_files())},importFiles(e){return d.import_files(JSON.stringify(e))},addCourse(e){return l.unpackArchive(e,`zip`,{extractDir:t}),JSON.parse(u(`POST`,`/api/content/reload`,``,`{}`))},call(e,t,n,r,i){return JSON.parse(u(e,t,n||``,r===void 0?``:JSON.stringify(r),i?JSON.stringify(i):``))}}}let r=null,i=Promise.resolve();const a=(e,t)=>new Promise((n,r)=>e.FS.syncfs(t,e=>e?r(e):n()));async function o(t){let{loadPyodide:i}=await import(
+/* @vite-ignore */
+e+`pyodide.mjs`),o=await fetch(new URL(`../py/lp.zip`,self.location.href));if(!o.ok)throw Error(`Couldn't download the course (HTTP ${o.status})`);r=await n({loadPyodide:i,zip:await o.arrayBuffer(),visitor:t,status:e=>postMessage({type:`status`,text:e}),onDeadline:e=>postMessage({type:`deadline`,seconds:e}),async mountData(e,t){e.FS.mount(e.FS.filesystems.IDBFS,{},t),await a(e,!0)}}),postMessage({type:`ready`})}onmessage=({data:e})=>{e.kind===`start`?o(e.visitor).catch(e=>postMessage({type:`fatal`,error:String(e&&e.message||e)})):i=i.then(async()=>{let t;try{e.kind===`export`?t={status:200,data:r.exportFiles()}:e.kind===`import`?(t={status:200,data:{files:r.importFiles(e.files)}},await a(r.py,!1)):e.kind===`course`?t={status:200,data:r.addCourse(e.buf)}:(t=r.call(e.method,e.path,e.query,e.body,e.ai),e.method===`POST`&&await a(r.py,!1))}catch(e){t={status:500,data:{error:String(e&&e.message||e)}}}postMessage({type:`result`,id:e.id,...t})})};
