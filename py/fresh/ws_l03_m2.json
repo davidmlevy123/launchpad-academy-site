@@ -1,0 +1,1 @@
+{"ws":"l03_m2","files":{"tickets.py":"# Mission 3.2: Ticket machine\nage = int(input(\"How old are you? \"))\n\nif age < 5:\n    print(\"Your ticket is free!\")\n# add elif and else for the other prices\n"},"meta":{"lesson":"l03","mission":"m2"},"run":"tickets.py","timeout":15,"inherits":false}

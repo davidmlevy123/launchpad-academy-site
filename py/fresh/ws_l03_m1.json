@@ -1,0 +1,1 @@
+{"ws":"l03_m1","files":{"door.py":"# Mission 3.1: The secret door\nguess = input(\"What's the password? \")\n\n# Check the password with if / else.\n"},"meta":{"lesson":"l03","mission":"m1"},"run":"door.py","timeout":15,"inherits":false}

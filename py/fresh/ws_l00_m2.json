@@ -1,0 +1,1 @@
+{"ws":"l00_m2","files":{"rocket.py":"# Mission 0.2: Rocket art\n# Finish the rocket! Add more print lines.\n\nprint(\"    /\\\\\")\nprint(\"   /  \\\\\")\nprint(\"  |    |\")\nprint(\"  | () |\")\n"},"meta":{"lesson":"l00","mission":"m2"},"run":"rocket.py","timeout":15,"inherits":false}

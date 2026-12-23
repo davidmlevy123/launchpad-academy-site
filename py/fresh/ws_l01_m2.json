@@ -1,0 +1,1 @@
+{"ws":"l01_m2","files":{"alive.py":"# Mission 1.2: How long have you been alive?\nage = 12\n\ndays = age * 365\n# make the hours and minutes variables here\n\nprint(f\"{age} years is about {days} days.\")\n"},"meta":{"lesson":"l01","mission":"m2"},"run":"alive.py","timeout":15,"inherits":false}

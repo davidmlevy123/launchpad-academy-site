@@ -1,0 +1,1 @@
+{"ws":"l03_m3","files":{"rps.py":"# Mission 3.3: Rock, paper, scissors referee\np1 = input(\"Player 1, rock, paper or scissors? \").lower()\np2 = input(\"Player 2, rock, paper or scissors? \").lower()\n\nif p1 == p2:\n    print(\"It's a tie!\")\n"},"meta":{"lesson":"l03","mission":"m3"},"run":"rps.py","timeout":15,"inherits":false}

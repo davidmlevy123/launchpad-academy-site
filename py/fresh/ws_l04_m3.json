@@ -1,0 +1,1 @@
+{"ws":"l04_m3","files":{"lights.py":"# Mission 4.3: Traffic light\nimport turtle\n\nt = turtle.Turtle()\nt.speed(0)\nt.hideturtle()\n\n# Move to where the red light goes, then make a big red dot.\nt.penup()\nt.goto(0, 100)\n"},"meta":{"lesson":"l04","mission":"m3"},"run":"lights.py","timeout":15,"inherits":false}

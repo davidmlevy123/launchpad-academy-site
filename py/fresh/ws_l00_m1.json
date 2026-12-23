@@ -1,0 +1,1 @@
+{"ws":"l00_m1","files":{"hello.py":"# Mission 0.1: Hello, world!\n# Press Run to see what this does.\n\nprint(\"Hello, world!\")\n\n# Now add 3 more print lines here:\n\n"},"meta":{"lesson":"l00","mission":"m1"},"run":"hello.py","timeout":15,"inherits":false}

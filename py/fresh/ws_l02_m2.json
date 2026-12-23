@@ -1,0 +1,1 @@
+{"ws":"l02_m2","files":{"timemachine.py":"# Mission 2.2: Time machine\nage = input(\"How old are you? \")\nyears = input(\"How many years shall we travel? \")\n\n# Turn the answers into numbers, work it out, and print the two lines.\n"},"meta":{"lesson":"l02","mission":"m2"},"run":"timemachine.py","timeout":15,"inherits":false}

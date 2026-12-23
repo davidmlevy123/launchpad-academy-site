@@ -1,0 +1,1 @@
+{"ws":"l04_m1","files":{"square.py":"# Mission 4.1: A perfect square\nimport turtle\n\nt = turtle.Turtle()\nt.forward(100)\nt.left(90)\n# keep going...\n"},"meta":{"lesson":"l04","mission":"m1"},"run":"square.py","timeout":15,"inherits":false}

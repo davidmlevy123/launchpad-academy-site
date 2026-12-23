@@ -1,0 +1,1 @@
+{"ws":"l00_m3","files":{"bugs.py":"# Mission 0.3: Bug hunt\n# There are four bugs. Fix them one at a time!\n\nprint(\"Bugs are just puzzles.)\nPrint(\"I can fix them!\")\nprint(\"2 + 2 =\", 2 + 2\nprnt(\"The end\")\n"},"meta":{"lesson":"l00","mission":"m3"},"run":"bugs.py","timeout":15,"inherits":false}

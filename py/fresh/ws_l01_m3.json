@@ -1,0 +1,1 @@
+{"ws":"l01_m3","files":{"badge.py":"# Mission 1.3: Name badge\nname = \"Mika\"\n\ngreeting = f\"Hello, I'm {name}\"\nmiddle = \"* \" + greeting + \" *\"\n\n# Make a line of stars exactly as long as `middle`, then print the three lines.\nprint(middle)\n"},"meta":{"lesson":"l01","mission":"m3"},"run":"badge.py","timeout":15,"inherits":false}

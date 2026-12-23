@@ -1,0 +1,1 @@
+{"ws":"l02_m3","files":{"story.py":"# Mission 2.3: Silly story maker\nadjective = input(\"Give me a describing word: \")\nanimal = input(\"Name an animal: \")\n\n# Ask for at least three more words...\n\nprint(f\"Once upon a time there was a {adjective} {animal}.\")\n"},"meta":{"lesson":"l02","mission":"m3"},"run":"story.py","timeout":15,"inherits":false}

@@ -1,0 +1,1 @@
+{"ws":"l02_m1","files":{"chat.py":"# Mission 2.1: Chatbot\nname = input(\"What's your name? \")\nprint(f\"Hi {name}!\")\n\n# Ask about their favourite food, then reply using both answers.\n"},"meta":{"lesson":"l02","mission":"m1"},"run":"chat.py","timeout":15,"inherits":false}

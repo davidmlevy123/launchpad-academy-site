@@ -1,0 +1,1 @@
+{"ws":"l02_m4","files":{"shop.py":"# Bonus 2.4: Shop till you drop\nprice = input(\"Price of one item? \")\nhow_many = input(\"How many? \")\n"},"meta":{"lesson":"l02","mission":"m4"},"run":"shop.py","timeout":15,"inherits":false}
